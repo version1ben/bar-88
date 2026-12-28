@@ -1,6 +1,6 @@
 # Bar 88
 
-![The Bar 88 title screen: a neon sign over a dark, candlelit terrace in the rain](screenshots/title.jpg)
+![The Bar 88 logo over the rooftop pool and skyline, with the main controls along the bottom](screenshots/title-rooftop.png)
 
 Bar 88 is a first-person 3D bar game set on the 88th floor of a cyberpunk tower where it never stops raining. You are the only waiter on shift. Take orders, mix drinks by hand, carry them across four floors, and keep everyone happy until closing time.
 
